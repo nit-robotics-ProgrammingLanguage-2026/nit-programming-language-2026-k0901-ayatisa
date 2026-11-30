@@ -20,5 +20,5 @@ int main(void)
     /* TODO: 最後に入力された要素を表示する */
     printf("%d\n", data[NUM - 1]);
 
-    return 0;
+    return 0;  
 }
